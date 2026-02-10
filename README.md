@@ -14,13 +14,11 @@
 
 **AnatomyX** is an innovative open-source immersive anatomy learning platform that combines Virtual Reality (VR) experiences with web-based 3D visualization. Built for medical students, healthcare professionals, and anatomy enthusiasts, AnatomyX provides an interactive, engaging way to explore human anatomy.
 
-**Note:** This project uses anatomical data and systems from [Z-Anatomy](https://github.com/Z-Anatomy), an open-source collaborative project for anatomical terminology and 3D models.
-
 ### Key Features
 
 - 🥽 **VR-based Human Anatomy Exploration** - Immersive Meta Quest VR experience
 - 🌐 **Web-based 3D Visualization** - Browser-based anatomy viewer (no downloads required)
-- 📚 **Modular Anatomy Systems** - Explore skeletal, muscular, cardiovascular, nervous, respiratory, and digestive systems (powered by Z-Anatomy)
+- 📚 **Modular Anatomy Systems** - Explore skeletal, muscular, cardiovascular, nervous, respiratory, and digestive systems
 - 🎓 **Educational Tools** - Quizzes, learning paths, and AI-powered study assistant
 - 💼 **Research & Education Ready** - Perfect for academic institutions and medical training
 - 📱 **Responsive Design** - Works on desktop, tablet, and mobile devices
@@ -199,20 +197,9 @@ Please read our [Contributing Guidelines](CONTRIBUTING.md) for more details.
 
 ## 📄 License
 
-### Application Code
-The AnatomyX web application code is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+The AnatomyX project (including application code and anatomical data) is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
 
-### Anatomical Data & Systems
-The anatomical terminology, systems, and data used in this project are sourced from [Z-Anatomy](https://github.com/Z-Anatomy) and are licensed under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
-
-**Attribution Requirements:**
-- When using or distributing this project, you must maintain attribution to both AnatomyX and Z-Anatomy
-- Any derivative works using the anatomical data must be shared under the same CC BY-SA 4.0 license
-- Commercial use is permitted, but attribution is required
-
-**Z-Anatomy Attribution:**
-> Anatomical data provided by Z-Anatomy (https://github.com/Z-Anatomy)  
-> Licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+Feel free to use, modify, and distribute this project for both educational and commercial purposes.
 
 ---
 
@@ -226,17 +213,12 @@ The anatomical terminology, systems, and data used in this project are sourced f
 
 ## 🙏 Acknowledgments
 
-### Special Thanks to Z-Anatomy
-This project utilizes anatomical terminology, systems, and data from **[Z-Anatomy](https://github.com/Z-Anatomy)**, an open-source collaborative project dedicated to providing accurate anatomical models and standardized medical terminology. Z-Anatomy is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
-
-We are grateful to the Z-Anatomy team and contributors for making high-quality anatomical data freely available to the educational and medical community.
-
-### Other Acknowledgments
 - **Laravel Community** - For the amazing framework
 - **Tailwind Labs** - For Tailwind CSS
 - **Unity Technologies** - For Unity XR toolkit
 - **Meta** - For Quest VR platform
 - **Google** - For Gemini AI API
+- **Medical Education Community** - For inspiration and feedback
 
 ---
 
